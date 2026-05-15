@@ -1,0 +1,51 @@
+* {
+  box-sizing: content-box;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+h1 {
+  color: beige;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  text-transform: capitalize;
+  font-size: 100px;
+}
+.parent {
+  background-color: bisque;
+  height: 50%;
+  width: 50%;
+}
+.child {
+  background-color: rgb(54, 33, 8);
+  height: 10%;
+  width: 10%;
+  animation: movebox;
+  /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+  animation-duration: 1s;
+}
+@keyframes movebox {
+  /* from {
+        transform: translateX(0px);
+    }
+  to {
+    transform: translateX(400px);
+  }
+} */
+/* or */
+0%{
+    transform: translate(10px);
+}
+50%{
+    transform: translate(500px);
+    
+    transform:rotate(25deg);
+}
+100%{
+    transform: translate(900px);
+}}

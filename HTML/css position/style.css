@@ -1,0 +1,24 @@
+html,
+body {
+  height: 200%;
+  margin: 0;
+  
+  
+}
+.heading {
+  color: rgb(249, 98, 3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+    
+  height: 50%;
+  width: 50%;
+  background-color: rgb(181, 146, 97);
+}
+.diff1 {
+    position: sticky;
+    width: 100%;
+    height: 20%;
+    left: 30%;
+  background-color: rgb(216, 87, 87);
+}
